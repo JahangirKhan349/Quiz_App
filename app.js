@@ -155,3 +155,9 @@ function nextQues() {
 
 
 
+function prevQues() {
+    if (indexNumber > 0) {
+        indexNumber--;
+        renderUI();
+    }
+}
